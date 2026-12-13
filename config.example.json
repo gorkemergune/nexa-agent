@@ -1,0 +1,10 @@
+{
+  "person": "Görkem",
+  "slots": ["yaver", "scholar", "chrono", "coach", "mentor"],
+  "agentNames": { "yaver": "Friday", "scholar": "Jarvix" },
+  "task": "Proje 2 - UI",
+  "writeVerb": "tasarliyor",
+  "bannedWords": ["gizli-proje-kod-adi", "musteri-adi"],
+  "broadcastDelaySec": 0,
+  "port": 4317
+}
