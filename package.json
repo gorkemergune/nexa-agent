@@ -1,0 +1,19 @@
+{
+  "name": "nexa-ajan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code oturumlarını maskeleyip NEXA canlı ofisine ve yayın sayfasına aktaran yerel daemon",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/daemon.mjs",
+    "dry-run": "node src/daemon.mjs --dry-run",
+    "doctor": "node src/doctor.mjs",
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  }
+}
