@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" width="720" height="196" font-family="system-ui,Segoe UI,sans-serif">
+<style>
+.m{font-family:ui-monospace,Consolas,monospace}.big{font-size:18px;font-weight:600}.dim{font-size:13px;fill:#94a3b8}
+.h{font-size:11px;letter-spacing:1.5px;fill:#64748b}text{fill:#e2e8f0}
+.s{opacity:0;animation:f 12s infinite}
+@keyframes f{0%,16.667%{opacity:1}16.677%,100%{opacity:0}}
+.flow{stroke-dasharray:6 8;animation:d 1s linear infinite}@keyframes d{to{stroke-dashoffset:-14}}
+</style>
+<rect width="720" height="196" rx="14" fill="#0b1120"/>
+<rect x="24" y="24" width="270" height="124" rx="10" fill="#111a2e"/>
+<rect x="426" y="24" width="270" height="124" rx="10" fill="#111a2e"/>
+<text x="44" y="54" class="h">CLAUDE CODE</text>
+<text x="446" y="54" class="h">AGENT · FRIDAY</text>
+<path class="flow" d="M306 86H414" stroke="#475569" stroke-width="2" fill="none"/>
+<path d="M408 80l8 6-8 6" stroke="#475569" stroke-width="2" fill="none"/>
+<text x="360" y="72" text-anchor="middle" class="h">MASKED</text>
+<rect x="24" y="170" width="104" height="4" rx="2" fill="#1e293b"/><rect x="137.6" y="170" width="104" height="4" rx="2" fill="#1e293b"/><rect x="251.2" y="170" width="104" height="4" rx="2" fill="#1e293b"/><rect x="364.79999999999995" y="170" width="104" height="4" rx="2" fill="#1e293b"/><rect x="478.4" y="170" width="104" height="4" rx="2" fill="#1e293b"/><rect x="592" y="170" width="104" height="4" rx="2" fill="#1e293b"/>
+<g class="s" style="animation-delay:-12s">
+  <text x="44" y="98" class="m big">UserPromptSubmit</text>
+  <text x="44" y="124" class="m dim">you send a prompt</text>
+  <circle cx="454" cy="92" r="7" fill="#a78bfa"/>
+  <text x="470" y="98" class="big" style="fill:#a78bfa">thinking</text>
+  <text x="447" y="124" class="m dim">dusunuyor · —</text>
+  <rect x="24" y="170" width="104" height="4" rx="2" fill="#a78bfa"/>
+</g>
+<g class="s" style="animation-delay:-10s">
+  <text x="44" y="98" class="m big">PreToolUse</text>
+  <text x="44" y="124" class="m dim">Read</text>
+  <circle cx="454" cy="92" r="7" fill="#38bdf8"/>
+  <text x="470" y="98" class="big" style="fill:#38bdf8">working</text>
+  <text x="447" y="124" class="m dim">inceliyor · Read</text>
+  <rect x="137.6" y="170" width="104" height="4" rx="2" fill="#38bdf8"/>
+</g>
+<g class="s" style="animation-delay:-8s">
+  <text x="44" y="98" class="m big">PreToolUse</text>
+  <text x="44" y="124" class="m dim">Edit</text>
+  <circle cx="454" cy="92" r="7" fill="#38bdf8"/>
+  <text x="470" y="98" class="big" style="fill:#38bdf8">working</text>
+  <text x="447" y="124" class="m dim">tasarliyor · Edit</text>
+  <rect x="251.2" y="170" width="104" height="4" rx="2" fill="#38bdf8"/>
+</g>
+<g class="s" style="animation-delay:-6s">
+  <text x="44" y="98" class="m big">PreToolUse</text>
+  <text x="44" y="124" class="m dim">Bash · npm test</text>
+  <circle cx="454" cy="92" r="7" fill="#fbbf24"/>
+  <text x="470" y="98" class="big" style="fill:#fbbf24">working</text>
+  <text x="447" y="124" class="m dim">test-ediyor · Bash</text>
+  <rect x="364.79999999999995" y="170" width="104" height="4" rx="2" fill="#fbbf24"/>
+</g>
+<g class="s" style="animation-delay:-4s">
+  <text x="44" y="98" class="m big">Stop</text>
+  <text x="44" y="124" class="m dim">turn finished</text>
+  <circle cx="454" cy="92" r="7" fill="#4ade80"/>
+  <text x="470" y="98" class="big" style="fill:#4ade80">done</text>
+  <text x="447" y="124" class="m dim">bitirdi · —</text>
+  <rect x="478.4" y="170" width="104" height="4" rx="2" fill="#4ade80"/>
+</g>
+<g class="s" style="animation-delay:-2s">
+  <text x="44" y="98" class="m big">(6 s later)</text>
+  <text x="44" y="124" class="m dim">nothing running</text>
+  <circle cx="454" cy="92" r="7" fill="#64748b"/>
+  <text x="470" y="98" class="big" style="fill:#64748b">idle</text>
+  <text x="447" y="124" class="m dim">— · —</text>
+  <rect x="592" y="170" width="104" height="4" rx="2" fill="#64748b"/>
+</g>
+</svg>
